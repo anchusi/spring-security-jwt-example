@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: spring-security-jwt-example
+  description: An example project demonstrating the integration of Spring Security with JWT for authentication and authorization.
+  annotations:
+    github.com/project-slug: anchusi/spring-security-jwt-example
+    jira/project-key: SCRUM
+    jira/label: backstage-component:spring-security-jwt-example
+spec:
+  type: application
+  owner: ICS
+  lifecycle: experimental
